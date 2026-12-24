@@ -20,7 +20,7 @@ title                    : "Tao Xu"
 title_separator          : "-"
 subtitle                 : "Version 2.0.0" # site tagline that appears below site title in masthead
 name                     : "Tao Xu"
-description              : "a website all about me."
+description              : "Tao Xu is an AI Product Manager in Singapore building AIGC, AI translation and regulatory monitoring products for content and user growth. Portfolio, CV and projects."
 url                      : "https://taoxee.github.io/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "taoxee/taoxee.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -114,7 +114,7 @@ analytics:
 author:
   name             : "Tao Xu"
   avatar           : "/assets/images/bio-photo.jpg"
-  bio              : "PMP Certified, Results-driven project manager with 2+ years leading tech and security projects across APAC. Passionate about **AI**, **data science**, and creating meaningful digital experiences."
+  bio              : "PMP-certified **AI Product Manager** working on content and user growth. I build AIGC, AI translation and regulatory monitoring products across APAC."
   location         : "🌏 China | Singapore | Australia | Remote"
   email            : "xutao1486@gmail.com"
   github           : "taoxee"

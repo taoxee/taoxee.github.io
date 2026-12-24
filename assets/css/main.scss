@@ -1847,6 +1847,30 @@ textarea {
   margin-top: 0.3rem;
 }
 
+/* Track-record strip: earlier figures, deliberately quieter than the headline metrics */
+.bento-history {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+.bento-history .bento-section-label { margin-bottom: 0.4rem; }
+.bento-history-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem 1.25rem;
+}
+.bento-history-grid > * {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #666;
+  text-decoration: none;
+}
+.bento-history-grid strong { font-size: 0.95rem; color: #2d3748; }
+.bento-history-grid a span { color: #007AFF; }
+.bento-history-grid a:hover span { text-decoration: underline; }
+
 /* LLM / Research card */
 .bento-card--research h3 {
   font-size: 1.05rem;
@@ -1930,6 +1954,10 @@ textarea {
 }
 
 /* Project card */
+.bento-project-row { padding: 0.5rem 0; border-bottom: 1px solid #d0eaff; }
+.bento-project-row:last-of-type { border-bottom: none; }
+.bento-project-row .bento-card-title { margin-bottom: 0.15rem; }
+.bento-project-row .bento-card-sub { margin: 0; }
 .bento-card--project { background: #f0f9ff; border-color: #d0eaff; }
 
 /* Tech stack card */
@@ -1993,6 +2021,7 @@ textarea {
   .bento-item--hero   { grid-column: span 6; grid-row: span 1; }
   .bento-item--medium { grid-column: span 3; }
   .bento-item--third  { grid-column: span 3; }
+  .bento-item--projects { grid-column: span 6; } /* third card would sit alone in a half row */
   .bento-item--wide   { grid-column: span 4; }
   .bento-item--cta    { grid-column: span 2; }
   .bento-hero-name { font-size: 2rem; }
@@ -2005,6 +2034,7 @@ textarea {
   .bento-item--medium,
   .bento-item--wide   { grid-column: span 2; }
   .bento-item--third  { grid-column: span 1; }
+  .bento-item--projects { grid-column: span 2; }
   .bento-item--cta    { grid-column: span 2; }
 }
 
@@ -2014,6 +2044,7 @@ textarea {
   .bento-item--hero,
   .bento-item--medium,
   .bento-item--third,
+  .bento-item--projects,
   .bento-item--wide,
   .bento-item--cta  { grid-column: span 1; grid-row: span 1; }
   .bento-hero-name  { font-size: 1.8rem; }
@@ -2164,3 +2195,10 @@ article.page,
   .home-float-nav__link { padding: 6px 11px; font-size: 0.78rem; }
   .home-float-nav__lang-btn { padding: 6px 10px; font-size: 0.74rem; }
 }
+
+/* Let the location line wrap: at the 200px sidebar width it overflowed and
+   produced a horizontal scrollbar */
+.author__urls li[itemprop="homeLocation"] { white-space: normal; }
+
+/* Keep the heading clear of the fixed float nav when linked from the home page */
+#certifications { scroll-margin-top: 90px; }
