@@ -39,8 +39,8 @@ classes: wide
 </div>
 
 <!-- ==================== 证书轮播组件 ==================== -->
-<h2 id="certifications" class="reveal" style="font-size: 2.5rem; font-weight: 600; color: #2d3748; margin: 4rem 0 2rem 0; text-align: center;">
-  <span style="background: linear-gradient(135deg, #00c9ff, #92fe9d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;" data-translate="Certifications">Certifications</span>
+<h2 class="reveal" style="font-size: 2.5rem; font-weight: 600; color: #2d3748; margin: 4rem 0 2rem 0; text-align: center;">
+  <span id="certifications" style="background: linear-gradient(135deg, #00c9ff, #92fe9d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;" data-translate="Certifications">Certifications</span>
 </h2>
 
 <!-- Swiper CSS 样式库（CDN） -->
