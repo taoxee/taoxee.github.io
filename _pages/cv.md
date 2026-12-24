@@ -21,7 +21,7 @@ classes: wide
   <!-- 下载按钮容器 - 中英文简历 -->
   <div class="cv-buttons-container">
     <!-- 英文简历下载按钮; SVG sits outside data-translate to survive translation engine -->
-    <a href="/assets/files/PM-TAO-Intl-Apr-15.pdf" download="TaoXu_CV_EN.pdf" class="cv-download-btn cv-btn-english">
+    <a href="/assets/files/PM-TAO-Intl-Dec-24.pdf" download="TaoXu_CV_EN.pdf" class="cv-download-btn cv-btn-english">
       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.125em;margin-right:0.4em;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span data-translate="cv_btn_english">English Resume</span>
     </a>
     <!-- 中文简历下载按钮; SVG sits outside data-translate to survive translation engine -->
@@ -32,7 +32,7 @@ classes: wide
   
   <!-- 更新日期 -->
   <p style="color: #999; font-size: 0.9rem; margin-top: 1rem;">
-    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.1em;margin-right:0.2em;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span data-translate="Last updated">Last updated</span>: <span id="lastUpdatedEN">15 April 2026</span>
+    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.1em;margin-right:0.2em;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span data-translate="Last updated">Last updated</span>: <span id="lastUpdatedEN">24 December 2026</span>
     &nbsp;|&nbsp;
     <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-0.1em;margin-right:0.2em;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span data-translate="Last updated">Last updated</span>: <span id="lastUpdatedCN">27 February 2026</span>
   </p>

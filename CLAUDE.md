@@ -11,7 +11,7 @@ Personal portfolio site for Tao Xu at https://taoxee.github.io/
 - Bilingual EN/ZH translation: `data-translate` attributes + JS dictionary in `_includes/scripts.html`. Google Translate fallback. Language persisted in `localStorage`.
 - LinkedIn social posts: data in `_data/social_posts.yml`, rendered via `_includes/linkedin-post-card.html`.
 - Certificate PDF carousel on CV page via Swiper.js (CDN).
-- CV PDF downloads: English (`/assets/files/PM-TAO-Intl-Apr-15.pdf`), Chinese (`/assets/files/PM-TAO-中文-Dec-12.pdf`).
+- CV PDF downloads: English (`/assets/files/PM-TAO-Intl-Dec-24.pdf`), Chinese (`/assets/files/PM-TAO-中文-Dec-12.pdf`).
 - Google Analytics: G-XQZWYLLV49 in `_includes/head/custom.html`.
 - Iconify for icons (CDN). Apple-inspired styling: Inter font, #007AFF blue.
 - Collapsible author sidebar with arrow toggle, localStorage persistence, layout reflow at 1024px and 1280px breakpoints.
